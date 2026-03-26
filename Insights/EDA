@@ -1,0 +1,41 @@
+-- ============================================
+-- Exploratory Data Analysis (EDA)
+-- ============================================
+
+-- 🔹 Top-Rated Games
+-- ✅ Interpretation: Elden Ring: Shadow of the Erdtree is the highest-rated game (4.80).
+-- Several games maintain ratings around 4.60, showing strong consistency in top-quality titles.
+-- Highly rated games are often also highly wishlisted, indicating strong player interest.
+
+-- 🔹 User Engagement Metrics
+-- ✅ Interpretation: Metrics like plays, wishlist, and backlog show user interaction patterns.
+-- Games with high engagement usually have better ratings.
+-- However, some games with moderate ratings still have high wishlist or backlog counts,
+-- indicating that popularity is not always directly linked to ratings.
+
+-- 🔹 Genre Popularity
+-- ✅ Interpretation: Adventure, RPG, and Shooter are the most dominant genres.
+-- These genres attract higher engagement, more plays, and greater sales.
+-- Niche genres have comparatively lower performance.
+
+-- 🔹 Platform Performance
+-- ✅ Interpretation: PS2, Xbox 360, and PS3 are among the top-performing platforms.
+-- Platform selection plays a crucial role in determining a game’s commercial success.
+
+-- 🔹 Regional Sales Trends
+-- ✅ Interpretation: North America generates the highest sales, followed by Europe and Japan.
+-- Regional preferences significantly influence genre performance and sales distribution.
+
+-- 🔹 Top Publishers
+-- ✅ Interpretation: Nintendo, Electronic Arts, and Activision are the leading publishers.
+-- Strong publisher reputation contributes to higher visibility and sales.
+
+-- 🔹 Rating vs Sales Correlation
+-- ✅ Interpretation: There is a moderate correlation between ratings and sales.
+-- High ratings generally help, but do not guarantee commercial success.
+-- Other factors like platform, marketing, and release timing are also important.
+
+-- 🔹 Trends Over Time
+-- ✅ Interpretation: Game releases and global sales have increased over time.
+-- Peaks in sales are observed during major game launches.
+-- Player engagement has also grown steadily.
